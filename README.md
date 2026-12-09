@@ -31,6 +31,8 @@ Additional pain points:
 | Key Manager trigger | Waits for RA checks to complete | Receives student info directly from lobby computer scan |
 | Incomplete students | Rejoin main queue | Resolved before arrival via form error instructions |
 | Swim lanes | 4 (Student, RA, Key Manager, Front Desk) | 5 (+ Lobby Computer) |
+
+![TO-BE process model, with the lobby computer lane added](TO-BE.png)
  
 ---
  
